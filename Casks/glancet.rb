@@ -1,6 +1,6 @@
 cask "glancet" do
-  version "0.3.5"
-  sha256 "16fae09a91a0a01d4ae6d3db883dd2294604c0f4c2621cb2062c9a379ee56ddb"
+  version "0.4.0"
+  sha256 "a32fae3ca2e7950be468222f61c7daf3bd014c678581d9aa939eaa430462e9ff"
 
   url "https://glancet.io/downloads/Glancet-#{version}.zip"
   name "Glancet"
